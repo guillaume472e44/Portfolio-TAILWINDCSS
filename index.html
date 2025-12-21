@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jane Cooper - Découvrez mes compétences</title>
+    <meta
+      name="description"
+      content="Je suis Jane Cooper, développeuse web freelance depuis 12 ans. Mon domaine d'expertise s'étend de l'intégration à la configuration back-end."
+    />
+    <link
+      rel="shortcut icon"
+      href="images/general/favicon.svg"
+      type="image/x-icon"
+    />
+    <link rel="stylesheet" href="./styles/output.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body id="top" class="font-poppins">
+    <!-- Header -->
+    <header>
+      <!-- Navigation -->
+      <nav class="bg-white z-50 fixed top-0 w-full shadow">
+        <div
+          id="main-nav"
+          class="max-w-3xl mx-auto p-4 md:p-5 flex items-center justify-between flex-wrap"
+        >
+          <a
+            href="#top"
+            aria-label="Accueil du portfolio"
+            class="text-lg lg:text-xl"
+            >Jane <strong>C</strong><span class="text-rose-600">.</span></a
+          >
+          <button
+            aria-controls="main-navlist"
+            aria-expanded="false"
+            id="menu-toggler"
+            class="cursor-pointer w-7 md:hidden"
+          >
+            <img
+              width="28"
+              height="28"
+              src="./images/hero/menu.svg"
+              alt="Ouvrir et fermer le menu"
+            />
+          </button>
+          <ul
+            id="main-navlist"
+            class="bg-white hidden text-center w-full pt-4 text-gray-800 md:w-auto md:block md:pt-0"
+          >
+            <li class="block py-3 md:inline md:py-0 md:mr-6">
+              <a
+                href="#cv"
+                class="text-sm uppercase font-semibold hover:text-rose-600"
+                >CV
+              </a>
+            </li>
+            <li class="block py-3 md:inline md:py-0 md:mr-6">
+              <a
+                href="#competences"
+                class="text-sm uppercase font-semibold hover:text-rose-600"
+                >Compétences
+              </a>
+            </li>
+            <li class="block py-3 md:inline md:py-0 md:mr-6">
+              <a
+                href="#projets"
+                class="text-sm uppercase font-semibold hover:text-rose-600"
+                >Projets
+              </a>
+            </li>
+            <li class="block py-3 md:inline md:py-0">
+              <a
+                href="#contact"
+                class="text-sm uppercase font-semibold hover:text-rose-600"
+                >Contact
+              </a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+
+      <!-- Hero section -->
+      <div class="relative px-6 pt-32 text-center text-main">
+        <div
+          class="w-44 md:w-64 mx-auto mb-10 relative after:absolute after:w-20 after:h-20 after:-bottom-3 after:-left-3 after:-z-10 after:border-solid after:border-2 after:border-main before:absolute before:w-20 before:h-20 before:-top-3 before:-right-3 before:-z-10 before:border-solid before:border-2 before:border-main"
+        >
+          <img
+            src="./images/hero/main-portrait.jpg"
+            alt="photographie de Jane Cooper"
+          />
+        </div>
+        <p class="mb-8 sm:text-lg md:text-3xl">
+          Bonjour, je suis <strong>Jane Cooper</strong>
+        </p>
+        <h1
+          class="font-lora text-4xl sm:text-5xl md:text-6xl mb-12 sm:mb-14 max-w-xs sm:max-w-md md:max-w-xl mx-auto font-light"
+        >
+          Développeuse <span class="italic">Freelance</span> en quête de
+          projets<span class="text-red-dark">.</span>
+        </h1>
+        <a
+          href="#"
+          class="group text-xs sm:text-sm md:text-base bg-main text-white inline-flex justify-center items-center py-4 px-6 md:px-10 mb-20 hover:bg-main-light duration-200"
+        >
+          Mes compétances
+          <img
+            width="14"
+            height="15"
+            class="ml-4 h-2.5 md:h-3 w-auto group-hover:translate-y-0.5 duration-200"
+            src="./images/general/arrowDown.png"
+            alt=""
+          />
+        </a>
+
+        <img
+          width="580"
+          height="1255"
+          class="absolute object-cover h-full top-1/2 left-1/2 -translate-y-1/2 -translate-x-1/2 -z-50"
+          src="./images/hero/decoration.png"
+          alt=""
+        />
+      </div>
+    </header>
+
+    <main>
+      <!-- Trust section -->
+      <section class="bg-main pt-14 md:pt-16 pb-12 lg:pb-20 px-4">
+        <p
+          class="font-lora italic text-center text-gray-light text-sm sm:text-base md:text-lg mb-4"
+        >
+          Des particuliers aux entreprises
+        </p>
+
+        <h2
+          class="text-white font-lora relative z-0 text-2xl sm:text-4xl md:text-5xl w-fit mx-auto mb-7 sm:mb-10 md:mb-12 after:absolute after:w-full after:h-2 sm:after:h-5 after:bottom-0 sm:after:-bottom-2 after:left-0 after:-z-10 after:bg-main-light"
+        >
+          Ils m'ont fait confiance
+        </h2>
+
+        <div
+          class="grid grid-cols-2 sm:grid-cols-4 mt-8 max-w-sm sm:max-w-xl lg:max-w-2xl mx-auto"
+        >
+          <div class="flex justify-center">
+            <img
+              width="132"
+              height="80"
+              class="h-16 sm:h-20 object-cover"
+              src="./images/company/Google.png"
+              alt="Logo de l'entreprise Google"
+            />
+          </div>
+          <div class="flex justify-center">
+            <img
+              width="132"
+              height="80"
+              class="h-16 sm:h-20 object-cover"
+              src="./images/company/Spotify.png"
+              alt="Logo de l'entreprise Spotify"
+            />
+          </div>
+          <div class="flex justify-center">
+            <img
+              width="132"
+              height="80"
+              class="h-16 sm:h-20 object-cover"
+              src="./images/company/Stripe.png"
+              alt="Logo de l'entreprise Stripe"
+            />
+          </div>
+          <div class="flex justify-center">
+            <img
+              width="132"
+              height="80"
+              class="h-16 sm:h-20 object-cover"
+              src="./images/company/Lyft.png"
+              alt="Logo de l'entreprise Lyft"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- CV -->
+      <section
+        id="cv"
+        class="px-6 pt-10 sm:pt-16 md:pt-24 pb-16 sm:pb-32 md:pb-44"
+      >
+        <p
+          class="font-lora italic text-center text-gray-dark text-sm sm:text-base md:text-lg mb-4"
+        >
+          Découvrez-moi à partir de mon CV
+        </p>
+
+        <h2
+          class="text-main font-lora relative z-0 text-2xl sm:text-4xl md:text-5xl w-fit mx-auto mb-7 sm:mb-10 md:mb-12 after:absolute after:w-full after:h-2 sm:after:h-5 after:bottom-0 sm:after:-bottom-2 after:left-0 after:-z-10 after:bg-red-light"
+        >
+          Éducation et Expérience
+        </h2>
+        <p
+          class="text-xs sm:text-sm text-gray-dark leading-5 sm:leading-7 max-w-xs sm:max-w-sm lg:max-w-md mx-auto text-center"
+        >
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam
+          voluptatum enim cupiditate impedit. Ratione minus laboriosam voluptas
+          animi.
+        </p>
+
+        <!-- grid -->
+        <div
+          class="text-main mt-12 grid grid-cols-1 max-w-xl mx-auto md:mt-24 md:grid-cols-2"
+        >
+          <!-- Col 1 avec les gros chiffres -->
+          <div class="font-lora text-center md:text-left">
+            <div class="mb-10 md:mb-24">
+              <p class="text-6xl font-medium mb-2 md:text-8xl md:mb-5">
+                12<span class="text-3xl md:text-4xl">+</span>
+              </p>
+              <p class="text-xl md:max-w-[120px]">Années d’expériences</p>
+            </div>
+            <div class="mb-10 md:mb-24">
+              <p class="text-6xl font-medium mb-2 md:text-8xl md:mb-5">52</p>
+              <p class="text-xl md:max-w-[120px]">Projets réalisés</p>
+            </div>
+            <div class="mb-10 md:mb-24">
+              <p class="text-6xl font-medium mb-2 md:text-8xl md:mb-5">
+                98<span class="text-3xl md:text-4xl">%</span>
+              </p>
+              <p class="text-xl md:max-w-[120px]">Clients satisfaits</p>
+            </div>
+          </div>
+
+          <!-- Col 2 le parcours -->
+          <div class="mt-10 text-center md:mt-0 md:text-left">
+            <span class="mb-8 inline-block">2021</span>
+
+            <div class="max-w-260 mx-auto mb-10 md:max-w-full md:mx-0">
+              <p class="font-lora text-xl mb-4">
+                Diplôme d’intégrateur & web développeur
+              </p>
+              <p class="text-sm text-gray-dark">3W Academy - Paris</p>
+            </div>
+            <div class="max-w-260 mx-auto mb-10 md:max-w-full md:mx-0">
+              <p class="font-lora text-xl mb-4">
+                Intégration & design de maquette web
+              </p>
+              <p class="text-sm text-gray-dark">DEV+ - Rouen</p>
+            </div>
+            <div class="max-w-260 mx-auto mb-10 md:max-w-full md:mx-0">
+              <p class="font-lora text-xl mb-4">
+                Développement de site web pour professionnels
+              </p>
+              <p class="text-sm text-gray-dark">WEBATRON - Paris</p>
+            </div>
+
+            <span class="mb-8 inline-block">2022</span>
+
+            <div class="max-w-260 mx-auto mb-10 md:max-w-full md:mx-0">
+              <p class="font-lora text-xl mb-4">
+                Titre professionnel webdesigner & webmaster
+              </p>
+              <p class="text-sm text-gray-dark">
+                Formation "Cap Design" - Bordeaux
+              </p>
+            </div>
+            <div class="max-w-260 mx-auto mb-16 md:max-w-full md:mx-0">
+              <p class="font-lora text-xl mb-4">
+                Développeur web & d’application mobile
+              </p>
+              <p class="text-sm text-gray-dark">ENIGMATIX - Bordeaux</p>
+            </div>
+            <a
+              href="./images/general/CV.pdf"
+              class="text-xs bg-main text-white flex max-w-260 mx-auto justify-center items-center py-4 px-6 sm:text-sm md:max-w-full md:text-base md:px-10"
+              download
+            >
+              Télécharger mon CV
+              <img
+                width="20"
+                height="18"
+                class="ml-4 h-2.5 w-auto duration-200 md:h-3"
+                src="./images/general/ArrowDownload.png"
+                alt=""
+              />
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills section -->
+      <section
+        id="competences"
+        class="bg-main px-4 pt-14 md:pt-20 pb-20 md:pb-24"
+      >
+        <p
+          class="font-lora italic text-center text-gray-light text-sm sm:text-base md:text-lg mb-4"
+        >
+          Voici mes technologies préférées
+        </p>
+
+        <h2
+          class="text-white font-lora relative z-0 text-2xl sm:text-4xl md:text-5xl w-fit mx-auto mb-7 sm:mb-10 md:mb-12 after:absolute after:w-full after:h-2 sm:after:h-5 after:bottom-0 sm:after:-bottom-2 after:left-0 after:-z-10 after:bg-main-light"
+        >
+          Mes compétences
+        </h2>
+        <p
+          class="text-xs sm:text-sm text-gray-light leading-5 sm:leading-7 max-w-xs sm:max-w-sm lg:max-w-md mx-auto text-center mb-16 sm:mb-6"
+        >
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam
+          voluptatum enim cupiditate impedit. Ratione minus laboriosam voluptas
+          animi.
+        </p>
+
+        <div
+          class="grid max-w-xs mx-auto grid-cols-2 sm:grid-cols-3 sm:max-w-md md:py-8 lg:flex lg:justify-center lg:max-w-none lg:items-center"
+        >
+          <div
+            class="text-white flex justify-center items-center flex-col p-2 lg:mx-6"
+          >
+            <img
+              class="h-10 mb-4 lg:h-12 xl:h-14"
+              src="./images/skills/JS.png"
+              alt="logo de Javascript"
+            />
+
+            <p class="font-lora text-xl md:text-2xl">Javascript</p>
+            <p class="italic text-gray-light">9 ans</p>
+          </div>
+          <div
+            class="text-white flex justify-center items-center flex-col p-4 lg:mx-6"
+          >
+            <img
+              class="h-10 mb-4 lg:h-12 xl:h-14"
+              src="./images/skills/React.png"
+              alt="logo de React"
+            />
+
+            <p class="font-lora text-xl md:text-2xl">React</p>
+            <p class="italic text-gray-light">5 ans</p>
+          </div>
+          <div
+            class="text-white flex justify-center items-center flex-col p-4 lg:mx-6"
+          >
+            <img
+              class="h-10 mb-4 lg:h-12 xl:h-14"
+              src="./images/skills/Flutter.png"
+              alt="logo de Flutter"
+            />
+
+            <p class="font-lora text-xl md:text-2xl">Flutter</p>
+            <p class="italic text-gray-light">3 ans</p>
+          </div>
+
+          <div
+            class="text-white flex justify-center items-center flex-col p-4 lg:mx-6"
+          >
+            <img
+              class="h-10 mb-4 lg:h-12 xl:h-14"
+              src="./images/skills/Sass.png"
+              alt="logo de Sass"
+            />
+
+            <p class="font-lora text-xl md:text-2xl">Sass</p>
+            <p class="italic text-gray-light">6 ans</p>
+          </div>
+
+          <div
+            class="text-white flex justify-center items-center flex-col p-4 lg:mx-6"
+          >
+            <img
+              class="h-10 mb-4 lg:h-12 xl:h-14"
+              src="./images/skills/Node.png"
+              alt="logo de Node"
+            />
+
+            <p class="font-lora text-xl md:text-2xl">Node</p>
+            <p class="italic text-gray-light">5 ans</p>
+          </div>
+
+          <div
+            class="text-white flex justify-center items-center flex-col p-4 lg:mx-6"
+          >
+            <img
+              class="h-10 mb-4 lg:h-12 xl:h-14"
+              src="./images/skills/Mongo.png"
+              alt="logo de MongoDB"
+            />
+
+            <p class="font-lora text-xl md:text-2xl">Mongo</p>
+            <p class="italic text-gray-light">5 ans</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects section -->
+
+      <section id="projets" class="pt-14 sm:pt-20 pb-20 sm:pb-28 lg:pb-72 px-4">
+        <p
+          class="font-lora italic text-center text-gray-dark text-sm sm:text-base md:text-lg mb-4"
+        >
+          Découvrez mon savoir-faire
+        </p>
+
+        <h2
+          class="text-main font-lora relative z-0 text-2xl sm:text-4xl md:text-5xl w-fit mx-auto mb-7 sm:mb-10 md:mb-12 after:absolute after:w-full after:h-2 sm:after:h-5 after:bottom-0 sm:after:-bottom-2 after:left-0 after:-z-10 after:bg-red-light"
+        >
+          Mes dernier projets
+        </h2>
+        <p
+          class="text-xs sm:text-sm text-gray-dark leading-5 sm:leading-7 max-w-xs sm:max-w-sm lg:max-w-md mx-auto text-center"
+        >
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam
+          voluptatum enim cupiditate impedit. Ratione minus laboriosam voluptas
+          animi.
+        </p>
+
+        <!-- grid -->
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-x-12 md:gap-y-28 max-w-4xl lg:max-w-5xl mx-auto mt-12 md:mt-24"
+        >
+          <div class="max-w-sm lg:max-w-full mx-auto cursor-pointer">
+            <div
+              class="group relative overflow-hidden mb-4 lg:mb-8 bg-gray-light"
+            >
+              <img
+                src="./images/mockups/mockup1.png"
+                alt="maquette d'un site e-commerce"
+              />
+              <a
+                href="#"
+                class="flex justify-center items-center font-semibold sm:text-lg lg:text-2xl absolute top-0 left-0 w-full h-full bg-main text-white opacity-0 z-10 translate-y-full duration-300 group-hover:translate-y-0 group-hover:opacity-70"
+                >Visitez le site</a
+              >
+            </div>
+            <p class="font-lora text-main font-medium text-xl sm:text-2xl mb-3">
+              Site E-commerce
+            </p>
+            <p
+              class="text-gray-dark text-xs sm:text-sm leading-5 sm:leading-7 max-w-xs sm:max-w-sm lg:max-w-md"
+            >
+              Lorem ipsum, dolor sit amet consectetur adipisicing elit. Culpa
+              itaque perspiciatis cupiditate explicabo alias velit non
+              doloremque quae?
+            </p>
+          </div>
+
+          <div
+            class="max-w-sm lg:max-w-full mx-auto cursor-pointer lg:translate-y-40"
+          >
+            <div
+              class="group relative overflow-hidden mb-4 lg:mb-8 bg-gray-light"
+            >
+              <img
+                src="./images/mockups/mockup2.png"
+                alt="maquette d'un site e-commerce"
+              />
+              <a
+                href="#"
+                class="flex justify-center items-center font-semibold sm:text-lg lg:text-2xl absolute top-0 left-0 w-full h-full bg-main text-white opacity-0 z-10 translate-y-full duration-300 group-hover:translate-y-0 group-hover:opacity-70"
+                >Visitez le site</a
+              >
+            </div>
+            <p class="font-lora text-main font-medium text-xl sm:text-2xl mb-3">
+              Application mobile pour la domotique
+            </p>
+            <p
+              class="text-gray-dark text-xs sm:text-sm leading-5 sm:leading-7 max-w-xs sm:max-w-sm lg:max-w-md"
+            >
+              Lorem ipsum, dolor sit amet consectetur adipisicing elit. Culpa
+              itaque perspiciatis cupiditate explicabo alias velit non
+              doloremque quae?
+            </p>
+          </div>
+
+          <div class="max-w-sm lg:max-w-full mx-auto cursor-pointer">
+            <div
+              class="group relative overflow-hidden mb-4 lg:mb-8 bg-gray-light"
+            >
+              <img
+                src="./images/mockups/mockup3.png"
+                alt="maquette d'un site e-commerce"
+              />
+              <a
+                href="#"
+                class="flex justify-center items-center font-semibold sm:text-lg lg:text-2xl absolute top-0 left-0 w-full h-full bg-main text-white opacity-0 z-10 translate-y-full duration-300 group-hover:translate-y-0 group-hover:opacity-70"
+                >Visitez le site</a
+              >
+            </div>
+            <p class="font-lora text-main font-medium text-xl sm:text-2xl mb-3">
+              Site de constructeur d'immeubles
+            </p>
+            <p
+              class="text-gray-dark text-xs sm:text-sm leading-5 sm:leading-7 max-w-xs sm:max-w-sm lg:max-w-md"
+            >
+              Lorem ipsum, dolor sit amet consectetur adipisicing elit. Culpa
+              itaque perspiciatis cupiditate explicabo alias velit non
+              doloremque quae?
+            </p>
+          </div>
+
+          <div
+            class="max-w-sm lg:max-w-full mx-auto cursor-pointer lg:translate-y-40"
+          >
+            <div
+              class="group relative overflow-hidden mb-4 lg:mb-8 bg-gray-light"
+            >
+              <img
+                src="./images/mockups/mockup4.png"
+                alt="maquette d'un site e-commerce"
+              />
+              <a
+                href="#"
+                class="flex justify-center items-center font-semibold sm:text-lg lg:text-2xl absolute top-0 left-0 w-full h-full bg-main text-white opacity-0 z-10 translate-y-full duration-300 group-hover:translate-y-0 group-hover:opacity-70"
+                >Visitez le site</a
+              >
+            </div>
+            <p class="font-lora text-main font-medium text-xl sm:text-2xl mb-3">
+              Application pour montage video
+            </p>
+            <p
+              class="text-gray-dark text-xs sm:text-sm leading-5 sm:leading-7 max-w-xs sm:max-w-sm lg:max-w-md"
+            >
+              Lorem ipsum, dolor sit amet consectetur adipisicing elit. Culpa
+              itaque perspiciatis cupiditate explicabo alias velit non
+              doloremque quae?
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact section -->
+
+      <section
+        id="contact"
+        class="py-20 sm:py-24 md:py-28 lg:py-32 px-4 mx-auto max-w-4xl border-solid border-t-2 border-gray-light"
+      >
+        <p
+          class="font-lora text-3xl sm:text-4xl md:text-5xl max-w-lg sm:max-w-xl md:max-w-3xl mx-auto text-center font-medium leading-snug sm:leading-snug md:leading-snug text-main mb-14 sm:mb-20"
+        >
+          Faites-moi savoir si vous êtes intêressés par une
+          <strong class="italic">potentielle collaboration</strong>. Je suis
+          disponible pour du travail en Freelance.
+        </p>
+
+        <div
+          class="text-main flex justify-center items-center flex-col md:flex-row md:justify-around"
+        >
+          <!-- bloc 1 -->
+          <div
+            class="border-2 border-gray-100 rounded-sm w-full max-w-xs text-center bg-zinc-50 py-16 px-4 lg:px-8 mb-5 md:mb-0"
+          >
+            <img
+              src="./images/footer/Mail.png"
+              alt="icone de mail"
+              class="block mx-auto h-9 md:h-12 mb-10"
+            />
+            <p class="font-bold mb-1 md:text-lg lg:text-xl">Adresse Mail</p>
+            <p class="md:text-lg">janecooper@gmail.com</p>
+          </div>
+          <!-- Bloc 2 -->
+          <div
+            class="border-2 border-gray-100 rounded-sm w-full max-w-xs text-center bg-zinc-50 py-16 px-4 lg:px-8 mb-5 md:mb-0"
+          >
+            <img
+              src="./images/footer/Mail.png"
+              alt="icone de mail"
+              class="block mx-auto h-9 md:h-12 mb-10"
+            />
+            <p class="font-bold mb-1 md:text-lg lg:text-xl">
+              Numéro de téléphone
+            </p>
+            <p class="md:text-lg">06 52 62 88 92</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-main py-12 md:py-10 lg:py-8 px-8">
+      <div
+        class="max-w-4xl mx-auto flex items-center lg:justify-between flex-col lg:flex-row"
+      >
+        <p class="text-white underline">janecooper@gmail.com</p>
+        <div class="flex my-4 lg:order-last">
+          <a href="#" target="_blank" class="p-2">
+            <img
+              src="./images/social-media/facebook.png"
+              alt="Visitez la page facebook de Jane Cooper"
+              class="h-4"
+            />
+          </a>
+          <a href="#" target="_blank" class="p-2">
+            <img
+              src="./images/social-media/instagram.png"
+              alt="Visitez la page Instagram de Jane Cooper"
+              class="h-4"
+            />
+          </a>
+          <a href="#" target="_blank" class="p-2">
+            <img
+              src="./images/social-media/linkedin.png"
+              alt="Visitez la page linkedin de Jane Cooper"
+              class="h-4"
+            />
+          </a>
+          <a href="#" target="_blank" class="p-2">
+            <img
+              src="./images/social-media/twitter.png"
+              alt="Visitez la page twitter de Jane Cooper"
+              class="h-4"
+            />
+          </a>
+        </div>
+
+        <p class="font-lora text-white text-base">
+          &copy; Copyright Jane Cooper. Tous droit réservés.
+        </p>
+      </div>
+    </footer>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
